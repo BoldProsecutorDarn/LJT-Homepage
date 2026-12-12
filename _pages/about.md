@@ -7,30 +7,30 @@ redirect_from:
   - /about.html
 ---
 
-I am **Junteng Liu**, a first-year Ph.D. candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology (HKUST), advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. degree. My research focuses on natural language processing and machine learning.
+I am **Junteng Liu**, a first-year PhD candidate at HKUST NLP Group, Hong Kong University of Science and Technology (HKUST), advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. degree. My research focuses on natural language processing and machine learning.
 
 ## Personal Details
 
 - **Name:** Junteng Liu
-- **Current position:** First-year Ph.D. candidate, HKUST NLP Group, Hong Kong University of Science and Technology
-- **Ph.D. program:** Ph.D. in Computer Science, 2024–Present, Hong Kong University of Science and Technology
-- **Undergraduate:** B.Eng., 2020–2024, Shanghai Jiao Tong University (graduated in June 2024)
+- **Current position:** First-year PhD candidate at HKUST NLP Group, Hong Kong University of Science and Technology
+- **Ph.D. program:** Ph.D. in Computer Science (2024-Present), Hong Kong University of Science and Technology
+- **Undergraduate:** B.Eng. (2020-2024), Shanghai Jiao Tong University (graduated in June 2024)
 - **Research focus:** Natural language processing and machine learning
 
 ## Academic Background
 
-- **Hong Kong University of Science and Technology (HKUST)** — Ph.D. in Computer Science, 2024–Present.
-  - Member of the HKUST NLP Group.
+- **Hong Kong University of Science and Technology (HKUST)** — Ph.D. in Computer Science (2024-Present).
+  - Member of HKUST NLP Group.
   - Ph.D. supervisor: Professor Junxian He.
-- **Shanghai Jiao Tong University (SJTU)** — B.Eng., 2020–2024 (graduated in June 2024).
+- **Shanghai Jiao Tong University (SJTU)** — B.Eng. (2020-2024), graduated in June 2024.
   - Professor Junxian He previously advised me during my undergraduate studies at SJTU.
 
 ## Research Experience
 
-- **Research Intern, MINIMAX** — February 2025 – Present.
-- **Research Intern, Tencent WXG** — June 2024 – September 2024.
+- **Research Intern at MINIMAX** (February 2025 - Present).
+- **Research Intern at Tencent WXG** (June 2024 - September 2024).
   - Advisor: Zifei Shan.
-- **Research Intern, Shanghai AI Lab** — June 2023 – December 2023.
+- **Research Intern at Shanghai AI Lab** (June 2023 - December 2023).
   - Advisor: Prof. Yu Cheng.
 
 ## Skills and Research Interests
